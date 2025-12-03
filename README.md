@@ -35,7 +35,7 @@ That's it! Same API across all asset classes.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/market_data.git
+git clone [https://github.com/yourusername/market_data.git](https://github.com/sumitgautam0101/CryptoStocksForexDataAPI)
 cd market_data
 ```
 
